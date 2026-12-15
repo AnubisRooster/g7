@@ -1,7 +1,7 @@
-# Graph Report - g7  (2026-12-07)
+# Graph Report - g7  (2026-12-15)
 
 ## Corpus Check
-- 84 files · ~80,100 words
+- 84 files · ~80,166 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 8 file(s) not represented in the graph (top: (none) 2, .bat 2, .db 1)
 
